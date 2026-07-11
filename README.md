@@ -8,6 +8,8 @@ Control an LED using ESP32 and a web page over WiFi.
 - ON button turns LED ON
 - OFF button turns LED OFF
 
+![ESP32 Project](esp.jpg)
+
 ## Hardware
 - ESP32
 - LED (built-in LED on GPIO 2)
